@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">DarkRec</string>
+    <string name="status_idle">מוכן להקלטה</string>
+    <string name="status_recording">מקליט…</string>
+    <string name="btn_start">התחל הקלטה</string>
+    <string name="btn_stop">עצור</string>
+    <string name="notif_channel_name">הקלטה פעילה</string>
+    <string name="notif_title">DarkRec מקליט</string>
+    <string name="notif_text">הקלטת וידאו פעילה ברקע</string>
+    <string name="perm_denied">יש לאשר גישה למצלמה ולמיקרופון כדי להקליט</string>
+    <string name="battery_hint">לביצועים טובים יותר ברקע, מומלץ לפטור את האפליקציה מחיסכון בסוללה</string>
+    <string name="battery_action">הגדרות סוללה</string>
+</resources>
